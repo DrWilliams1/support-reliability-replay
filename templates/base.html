@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{% block title %}Support Reliability Replay{% endblock %}</title><link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}"></head>
+<body>
+<a href="#main" class="skip">Skip to content</a>
+<header><a class="brand" href="{{ url_for('index') }}"><span class="mark">SR</span><span>Support Reliability<span class="brand-sub">REPLAY / INCIDENT HISTORY</span></span></a><nav aria-label="Main navigation"><a href="{{ url_for('index') }}">Observed queue</a><a href="{{ url_for('comparison') }}">Compare dates</a><a href="{{ url_for('method') }}">Data & method</a></nav><span class="tag">LOCAL · READ ONLY</span></header>
+<main id="main">{% block body %}{% endblock %}</main>
+<footer><span>141,712 real event records · UCI Incident Management Process Enriched Event Log</span><a href="{{ url_for('method') }}">Attribution, coverage & definitions →</a></footer>
+</body></html>
