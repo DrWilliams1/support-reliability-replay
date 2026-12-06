@@ -1,0 +1,207 @@
+{
+  "archive_bytes": 2400214,
+  "archive_sha256": "6294e29a311647306bfdfc85783f7df66517c197b9cd49aa5ee36ba9c525d1d6",
+  "columns": [
+    "number",
+    "incident_state",
+    "active",
+    "reassignment_count",
+    "reopen_count",
+    "sys_mod_count",
+    "made_sla",
+    "caller_id",
+    "opened_by",
+    "opened_at",
+    "sys_created_by",
+    "sys_created_at",
+    "sys_updated_by",
+    "sys_updated_at",
+    "contact_type",
+    "location",
+    "category",
+    "subcategory",
+    "u_symptom",
+    "cmdb_ci",
+    "impact",
+    "urgency",
+    "priority",
+    "assignment_group",
+    "assigned_to",
+    "knowledge",
+    "u_priority_confirmation",
+    "notify",
+    "problem_id",
+    "rfc",
+    "vendor",
+    "caused_by",
+    "closed_code",
+    "resolved_by",
+    "resolved_at",
+    "closed_at"
+  ],
+  "counter_decreases_between_time_ordered_rows": {
+    "reassignment_count": 0,
+    "reopen_count": 0,
+    "sys_mod_count": 5
+  },
+  "csv_bytes": 46212397,
+  "csv_sha256": "fd184bbfd62329cfe093e99da2ea7071905f2ead91900b448eb2635870821bef",
+  "date_fields": {
+    "closed_at": {
+      "max": "2017-02-18T15:00",
+      "min": "2016-02-29T17:47",
+      "missing_rows": 0,
+      "present_rows": 141712
+    },
+    "opened_at": {
+      "max": "2017-02-16T14:17",
+      "min": "2016-02-29T01:16",
+      "missing_rows": 0,
+      "present_rows": 141712
+    },
+    "resolved_at": {
+      "max": "2017-02-17T00:47",
+      "min": "2016-02-29T09:04",
+      "missing_rows": 3141,
+      "present_rows": 138571
+    },
+    "sys_created_at": {
+      "max": "2017-01-27T16:59",
+      "min": "2016-02-29T01:23",
+      "missing_rows": 53076,
+      "present_rows": 88636
+    },
+    "sys_updated_at": {
+      "max": "2017-02-18T15:00",
+      "min": "2016-02-29T01:23",
+      "missing_rows": 0,
+      "present_rows": 141712
+    }
+  },
+  "exact_duplicate_full_rows": 0,
+  "future_relative_to_row_update": {
+    "closed_at": 116726,
+    "opened_at": 5,
+    "resolved_at": 87471,
+    "sys_created_at": 0
+  },
+  "incidents": 24918,
+  "interpretation": [
+    "Counts are source-row facts, not estimates of the organization's total support workload.",
+    "Rows contain enriched eventual outcome fields; those fields are not reliable evidence of knowledge available at row-update time.",
+    "Timestamp ties are ordered by sys_mod_count; any unresolved conflicting tie must remain flagged rather than silently ordered by file position.",
+    "Counters are cumulative values on each row and must not be summed across incident histories."
+  ],
+  "latest_opened_after_update_incidents": 0,
+  "latest_state_incidents": {
+    "Closed": 24918
+  },
+  "missing_values_per_column": {
+    "active": 0,
+    "assigned_to": 27496,
+    "assignment_group": 14213,
+    "caller_id": 29,
+    "category": 78,
+    "caused_by": 141689,
+    "closed_at": 0,
+    "closed_code": 714,
+    "cmdb_ci": 141267,
+    "contact_type": 0,
+    "impact": 0,
+    "incident_state": 0,
+    "knowledge": 0,
+    "location": 76,
+    "made_sla": 0,
+    "notify": 0,
+    "number": 0,
+    "opened_at": 0,
+    "opened_by": 4835,
+    "priority": 0,
+    "problem_id": 139417,
+    "reassignment_count": 0,
+    "reopen_count": 0,
+    "resolved_at": 3141,
+    "resolved_by": 226,
+    "rfc": 140721,
+    "subcategory": 111,
+    "sys_created_at": 53076,
+    "sys_created_by": 53076,
+    "sys_mod_count": 0,
+    "sys_updated_at": 0,
+    "sys_updated_by": 0,
+    "u_priority_confirmation": 0,
+    "u_symptom": 32964,
+    "urgency": 0,
+    "vendor": 141468
+  },
+  "rows": 141712,
+  "rows_in_time_tie_groups": 27745,
+  "same_incident_update_time_groups": 13627,
+  "state_active_rows": [
+    {
+      "active": "true",
+      "rows": 5,
+      "state": "-100"
+    },
+    {
+      "active": "true",
+      "rows": 38716,
+      "state": "Active"
+    },
+    {
+      "active": "true",
+      "rows": 38,
+      "state": "Awaiting Evidence"
+    },
+    {
+      "active": "true",
+      "rows": 461,
+      "state": "Awaiting Problem"
+    },
+    {
+      "active": "true",
+      "rows": 14642,
+      "state": "Awaiting User Info"
+    },
+    {
+      "active": "true",
+      "rows": 707,
+      "state": "Awaiting Vendor"
+    },
+    {
+      "active": "false",
+      "rows": 24985,
+      "state": "Closed"
+    },
+    {
+      "active": "true",
+      "rows": 36407,
+      "state": "New"
+    },
+    {
+      "active": "false",
+      "rows": 1,
+      "state": "Resolved"
+    },
+    {
+      "active": "true",
+      "rows": 25750,
+      "state": "Resolved"
+    }
+  ],
+  "state_rows": {
+    "-100": 5,
+    "Active": 38716,
+    "Awaiting Evidence": 38,
+    "Awaiting Problem": 461,
+    "Awaiting User Info": 14642,
+    "Awaiting Vendor": 707,
+    "Closed": 24985,
+    "New": 36407,
+    "Resolved": 25751
+  },
+  "time_tie_groups_with_conflicting_max_mod_rows": 0,
+  "time_tie_groups_with_multiple_mod_counts": 13627,
+  "timestamp_format": "day/month/year hour:minute; timezone not specified by source",
+  "unknown_state_rows": 5
+}
