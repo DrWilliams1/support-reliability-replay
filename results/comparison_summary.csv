@@ -1,0 +1,6 @@
+start,end,change,incidents
+2016-03-31T18:00,2016-04-01T18:00,left_unresolved,184
+2016-03-31T18:00,2016-04-01T18:00,newly_observed,452
+2016-03-31T18:00,2016-04-01T18:00,other,7699
+2016-03-31T18:00,2016-04-01T18:00,returned_to_unresolved,0
+2016-03-31T18:00,2016-04-01T18:00,still_unresolved,1291

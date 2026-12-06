@@ -1,0 +1,400 @@
+{
+  "comparison": {
+    "counts": {
+      "left_unresolved": 184,
+      "newly_observed": 452,
+      "other": 7699,
+      "returned_to_unresolved": 0,
+      "still_unresolved": 1291
+    },
+    "end": "2016-04-01T18:00",
+    "start": "2016-03-31T18:00"
+  },
+  "cutoff_summary": [
+    {
+      "age_known_unresolved": 1793,
+      "aged_unresolved": 1301,
+      "ambiguous": 0,
+      "closed": 877,
+      "cutoff": "2016-03-15T18:00",
+      "flagged": 3896,
+      "median_age_hours": 150.43333333333334,
+      "observed": 4759,
+      "reassigned_unresolved": 1065,
+      "reopened_unresolved": 14,
+      "resolved": 2089,
+      "threshold_hours": 48.0,
+      "unknown": 0,
+      "unresolved": 1793
+    },
+    {
+      "age_known_unresolved": 1502,
+      "aged_unresolved": 1171,
+      "ambiguous": 0,
+      "closed": 5906,
+      "cutoff": "2016-04-01T18:00",
+      "flagged": 3745,
+      "median_age_hours": 197.84166666666667,
+      "observed": 9626,
+      "reassigned_unresolved": 882,
+      "reopened_unresolved": 20,
+      "resolved": 2218,
+      "threshold_hours": 48.0,
+      "unknown": 0,
+      "unresolved": 1502
+    },
+    {
+      "age_known_unresolved": 1218,
+      "aged_unresolved": 1152,
+      "ambiguous": 0,
+      "closed": 14510,
+      "cutoff": "2016-05-01T18:00",
+      "flagged": 2734,
+      "median_age_hours": 313.8,
+      "observed": 17204,
+      "reassigned_unresolved": 656,
+      "reopened_unresolved": 16,
+      "resolved": 1476,
+      "threshold_hours": 48.0,
+      "unknown": 0,
+      "unresolved": 1218
+    },
+    {
+      "age_known_unresolved": 0,
+      "aged_unresolved": 0,
+      "ambiguous": 0,
+      "closed": 24918,
+      "cutoff": "2017-02-18T15:00",
+      "flagged": 68,
+      "median_age_hours": null,
+      "observed": 24918,
+      "reassigned_unresolved": 0,
+      "reopened_unresolved": 0,
+      "resolved": 0,
+      "threshold_hours": 48.0,
+      "unknown": 0,
+      "unresolved": 0
+    }
+  ],
+  "early_incident_example": {
+    "age_hours": 4.733333333333333,
+    "bucket": "unresolved",
+    "cutoff": "2016-02-29T06:00",
+    "flags": [
+      "enriched_future_closure",
+      "enriched_future_resolution"
+    ],
+    "number": "INC0000045",
+    "reported_state": "New",
+    "selected_source_rows": [
+      1
+    ]
+  },
+  "future_leakage_experiment": {
+    "assignment_group_changed_by_final_row": 475,
+    "correct_unresolved": 1502,
+    "cutoff": "2016-04-01T18:00",
+    "eligible_incidents": 9626,
+    "interpretation": "The naive alternative uses eventual rows for the same observed incident cohort; it is deliberately invalid for historical decision support. Differences are not predictive-model accuracy scores.",
+    "naive_final_rows_after_cutoff": 3726,
+    "naive_final_unresolved": 0,
+    "priority_changed_by_final_row": 15,
+    "reported_state_changed_by_final_row": 3720
+  },
+  "priority_summary": [
+    {
+      "age_known_unresolved": 8,
+      "aged_unresolved": 7,
+      "ambiguous": 0,
+      "closed": 51,
+      "flagged": 42,
+      "median_age_hours": 322.425,
+      "observed": 90,
+      "priority": "1 - Critical",
+      "reassigned_unresolved": 3,
+      "reopened_unresolved": 0,
+      "resolved": 31,
+      "threshold_hours": 48.0,
+      "unknown": 0,
+      "unresolved": 8
+    },
+    {
+      "age_known_unresolved": 14,
+      "aged_unresolved": 9,
+      "ambiguous": 0,
+      "closed": 102,
+      "flagged": 47,
+      "median_age_hours": 78.35833333333333,
+      "observed": 148,
+      "priority": "2 - High",
+      "reassigned_unresolved": 9,
+      "reopened_unresolved": 0,
+      "resolved": 32,
+      "threshold_hours": 48.0,
+      "unknown": 0,
+      "unresolved": 14
+    },
+    {
+      "age_known_unresolved": 1412,
+      "aged_unresolved": 1091,
+      "ambiguous": 0,
+      "closed": 5480,
+      "flagged": 3540,
+      "median_age_hours": 194.98333333333335,
+      "observed": 9000,
+      "priority": "3 - Moderate",
+      "reassigned_unresolved": 836,
+      "reopened_unresolved": 20,
+      "resolved": 2108,
+      "threshold_hours": 48.0,
+      "unknown": 0,
+      "unresolved": 1412
+    },
+    {
+      "age_known_unresolved": 68,
+      "aged_unresolved": 64,
+      "ambiguous": 0,
+      "closed": 273,
+      "flagged": 116,
+      "median_age_hours": 642.4083333333333,
+      "observed": 388,
+      "priority": "4 - Low",
+      "reassigned_unresolved": 34,
+      "reopened_unresolved": 0,
+      "resolved": 47,
+      "threshold_hours": 48.0,
+      "unknown": 0,
+      "unresolved": 68
+    }
+  ],
+  "reconciliation": {
+    "check_count": 39,
+    "checks": [
+      {
+        "evidence": "4759 rows; 4759 unique IDs",
+        "name": "2016-03-15T18:00: unique incident rows",
+        "passed": true
+      },
+      {
+        "evidence": "4759 IDs found independently in raw CSV",
+        "name": "2016-03-15T18:00: raw source cohort",
+        "passed": true
+      },
+      {
+        "evidence": "Latest eligible timestamp and update counter independently selected from raw CSV",
+        "name": "2016-03-15T18:00: raw source winners",
+        "passed": true
+      },
+      {
+        "evidence": "Every selected observation is at or before the cutoff",
+        "name": "2016-03-15T18:00: cutoff isolation",
+        "passed": true
+      },
+      {
+        "evidence": "Bucket counts sum to 4759",
+        "name": "2016-03-15T18:00: partition reconciliation",
+        "passed": true
+      },
+      {
+        "evidence": "Only unresolved incidents contribute elapsed age",
+        "name": "2016-03-15T18:00: completed rows excluded from aging",
+        "passed": true
+      },
+      {
+        "evidence": "Invalid ages do not become negative durations",
+        "name": "2016-03-15T18:00: nonnegative valid ages",
+        "passed": true
+      },
+      {
+        "evidence": "9626 rows; 9626 unique IDs",
+        "name": "2016-04-01T18:00: unique incident rows",
+        "passed": true
+      },
+      {
+        "evidence": "9626 IDs found independently in raw CSV",
+        "name": "2016-04-01T18:00: raw source cohort",
+        "passed": true
+      },
+      {
+        "evidence": "Latest eligible timestamp and update counter independently selected from raw CSV",
+        "name": "2016-04-01T18:00: raw source winners",
+        "passed": true
+      },
+      {
+        "evidence": "Every selected observation is at or before the cutoff",
+        "name": "2016-04-01T18:00: cutoff isolation",
+        "passed": true
+      },
+      {
+        "evidence": "Bucket counts sum to 9626",
+        "name": "2016-04-01T18:00: partition reconciliation",
+        "passed": true
+      },
+      {
+        "evidence": "Only unresolved incidents contribute elapsed age",
+        "name": "2016-04-01T18:00: completed rows excluded from aging",
+        "passed": true
+      },
+      {
+        "evidence": "Invalid ages do not become negative durations",
+        "name": "2016-04-01T18:00: nonnegative valid ages",
+        "passed": true
+      },
+      {
+        "evidence": "17204 rows; 17204 unique IDs",
+        "name": "2016-05-01T18:00: unique incident rows",
+        "passed": true
+      },
+      {
+        "evidence": "17204 IDs found independently in raw CSV",
+        "name": "2016-05-01T18:00: raw source cohort",
+        "passed": true
+      },
+      {
+        "evidence": "Latest eligible timestamp and update counter independently selected from raw CSV",
+        "name": "2016-05-01T18:00: raw source winners",
+        "passed": true
+      },
+      {
+        "evidence": "Every selected observation is at or before the cutoff",
+        "name": "2016-05-01T18:00: cutoff isolation",
+        "passed": true
+      },
+      {
+        "evidence": "Bucket counts sum to 17204",
+        "name": "2016-05-01T18:00: partition reconciliation",
+        "passed": true
+      },
+      {
+        "evidence": "Only unresolved incidents contribute elapsed age",
+        "name": "2016-05-01T18:00: completed rows excluded from aging",
+        "passed": true
+      },
+      {
+        "evidence": "Invalid ages do not become negative durations",
+        "name": "2016-05-01T18:00: nonnegative valid ages",
+        "passed": true
+      },
+      {
+        "evidence": "24918 rows; 24918 unique IDs",
+        "name": "2017-02-18T15:00: unique incident rows",
+        "passed": true
+      },
+      {
+        "evidence": "24918 IDs found independently in raw CSV",
+        "name": "2017-02-18T15:00: raw source cohort",
+        "passed": true
+      },
+      {
+        "evidence": "Latest eligible timestamp and update counter independently selected from raw CSV",
+        "name": "2017-02-18T15:00: raw source winners",
+        "passed": true
+      },
+      {
+        "evidence": "Every selected observation is at or before the cutoff",
+        "name": "2017-02-18T15:00: cutoff isolation",
+        "passed": true
+      },
+      {
+        "evidence": "Bucket counts sum to 24918",
+        "name": "2017-02-18T15:00: partition reconciliation",
+        "passed": true
+      },
+      {
+        "evidence": "Only unresolved incidents contribute elapsed age",
+        "name": "2017-02-18T15:00: completed rows excluded from aging",
+        "passed": true
+      },
+      {
+        "evidence": "Invalid ages do not become negative durations",
+        "name": "2017-02-18T15:00: nonnegative valid ages",
+        "passed": true
+      },
+      {
+        "evidence": "Raising the review threshold cannot increase the flagged count",
+        "name": "threshold sensitivity is monotonic",
+        "passed": true
+      },
+      {
+        "evidence": "Priority summaries contain the entire default cohort exactly once",
+        "name": "priority cohorts partition observed rows",
+        "passed": true
+      },
+      {
+        "evidence": "Direct predicate and filter agree for 1420 incidents",
+        "name": "4-hour boundary count",
+        "passed": true
+      },
+      {
+        "evidence": "Direct predicate and filter agree for 1291 incidents",
+        "name": "24-hour boundary count",
+        "passed": true
+      },
+      {
+        "evidence": "Direct predicate and filter agree for 1171 incidents",
+        "name": "48-hour boundary count",
+        "passed": true
+      },
+      {
+        "evidence": "Direct predicate and filter agree for 1059 incidents",
+        "name": "72-hour boundary count",
+        "passed": true
+      },
+      {
+        "evidence": "Direct predicate and filter agree for 805 incidents",
+        "name": "168-hour boundary count",
+        "passed": true
+      },
+      {
+        "evidence": "9626 incidents in endpoint union",
+        "name": "comparison partitions union",
+        "passed": true
+      },
+      {
+        "evidence": "Newly observed is an endpoint set difference, not all incident openings",
+        "name": "comparison newly observed IDs",
+        "passed": true
+      },
+      {
+        "evidence": "INC0000045 has enriched future outcomes, which cannot establish completion at 06:00",
+        "name": "early example remains unresolved",
+        "passed": true
+      },
+      {
+        "evidence": "Timeline and queue honor the same cutoff",
+        "name": "early example excludes future observations",
+        "passed": true
+      }
+    ],
+    "passed": true
+  },
+  "source": {
+    "archive_sha256": "6294e29a311647306bfdfc85783f7df66517c197b9cd49aa5ee36ba9c525d1d6",
+    "events": 141712,
+    "incidents": 24918,
+    "maximum": "2017-02-18T15:00",
+    "minimum": "2016-02-29T01:23"
+  },
+  "threshold_sensitivity": [
+    {
+      "aged_unresolved": 1420,
+      "threshold_hours": 4
+    },
+    {
+      "aged_unresolved": 1291,
+      "threshold_hours": 24
+    },
+    {
+      "aged_unresolved": 1171,
+      "threshold_hours": 48
+    },
+    {
+      "aged_unresolved": 1059,
+      "threshold_hours": 72
+    },
+    {
+      "aged_unresolved": 805,
+      "threshold_hours": 168
+    }
+  ]
+}

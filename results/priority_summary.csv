@@ -1,0 +1,5 @@
+priority,unresolved,resolved,closed,unknown,ambiguous,observed,aged_unresolved,age_known_unresolved,median_age_hours,reassigned_unresolved,reopened_unresolved,flagged,threshold_hours
+1 - Critical,8,31,51,0,0,90,7,8,322.425,3,0,42,48.0
+2 - High,14,32,102,0,0,148,9,14,78.35833333333333,9,0,47,48.0
+3 - Moderate,1412,2108,5480,0,0,9000,1091,1412,194.98333333333335,836,20,3540,48.0
+4 - Low,68,47,273,0,0,388,64,68,642.4083333333333,34,0,116,48.0

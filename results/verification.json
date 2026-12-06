@@ -1,0 +1,9 @@
+{
+  "analysis_reconciliation_checks": 39,
+  "behavioral_tests": 43,
+  "passed": true,
+  "real_data_export_rows_verified": 1171,
+  "saved_analysis_reproduced": true,
+  "source_sha256_verified": true,
+  "verification_scope": "Python behavioral tests, in-process Flask HTTP tests, source checksum, raw-CSV reconciliation, saved-result reproduction, and complete filtered export. No interactive browser rendering test is claimed."
+}
